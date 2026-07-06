@@ -4,8 +4,6 @@
 
 *Search: solana arbitrage bot · Solana arbitrage · Jupiter arbitrage bot · DEX arbitrage Rust · Solana trading bot · Yellowstone gRPC · Jupiter API.*
 
-**Contact:** [@hodlwarden](https://t.me/hodlwarden)
-
 
 ### How it works
 
@@ -63,7 +61,7 @@
 1. **Clone and build**
 
    ```bash
-   git clone https://github.com/hodlwarden/solana-arbitrage-bot.git solana-arbitrage-bot && cd solana-arbitrage-bot
+   git clone https://github.com/rusto0212/solana-arbitrage-bot.git solana-arbitrage-bot && cd solana-arbitrage-bot
    cargo build --release
    ```
 
